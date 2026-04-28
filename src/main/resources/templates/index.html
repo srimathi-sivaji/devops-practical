@@ -1,0 +1,26 @@
+<html>
+<head>
+    <title>Login</title>
+</head>
+<body>
+    <h2>Bus Ticket Booking - Login</h2>
+
+    <form action="login" method="post">
+        Username: <input type="text" name="username" /><br/><br/>
+        Password: <input type="password" name="password" /><br/><br/>
+        <input type="submit" value="Login" />
+    </form>
+
+    <%
+        String error = request.getParameter("error");
+        if (error != null) {
+    %>
+        <p style="color:red;">Invalid credentials!</p>
+    <%
+        }
+    %>
+</body>
+</html>
+
+
+
